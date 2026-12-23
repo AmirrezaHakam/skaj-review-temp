@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "staff": [
+    {
+      "id": "demo-manager-1",
+      "display_name": "نسرین یزدان پرست",
+      "role": "manager",
+      "star_rating": 5,
+      "default_target_shifts": 4,
+      "can_baker_open": false,
+      "can_cashier": false,
+      "can_floor": false
+    },
+    {
+      "id": "assistant",
+      "display_name": "صدرا طریقی",
+      "role": "assistant_manager",
+      "star_rating": 5,
+      "default_target_shifts": 4,
+      "can_baker_open": false,
+      "can_cashier": false,
+      "can_floor": false
+    },
+    {
+      "id": "demo-staff-5",
+      "display_name": "فریبرز عشاقی",
+      "role": "barista",
+      "star_rating": 3,
+      "default_target_shifts": 5,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-7",
+      "display_name": "علی ابراهیمی",
+      "role": "barista",
+      "star_rating": 3,
+      "default_target_shifts": 6,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-1",
+      "display_name": "معصومه ابادی",
+      "role": "barista",
+      "star_rating": 3,
+      "default_target_shifts": 6,
+      "can_baker_open": true,
+      "can_cashier": false,
+      "can_floor": false
+    },
+    {
+      "id": "demo-staff-8",
+      "display_name": "امیررضا حکم",
+      "role": "barista",
+      "star_rating": 4,
+      "default_target_shifts": 5,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-9",
+      "display_name": "پارمیدا جان فشان",
+      "role": "barista",
+      "star_rating": 3,
+      "default_target_shifts": 4,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-4",
+      "display_name": "شایان جهان منش",
+      "role": "shift_supervisor",
+      "star_rating": 5,
+      "default_target_shifts": 5,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "lead-1",
+      "display_name": "رها بیگدلی",
+      "role": "barista",
+      "star_rating": 3,
+      "default_target_shifts": 6,
+      "can_baker_open": true,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-2",
+      "display_name": "مهدی راهپیما",
+      "role": "barista",
+      "star_rating": 3,
+      "default_target_shifts": 6,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-3",
+      "display_name": "ماهان جانمحمدی",
+      "role": "barista",
+      "star_rating": 4,
+      "default_target_shifts": 5,
+      "can_baker_open": true,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "lead-2",
+      "display_name": "غزل دهقانی",
+      "role": "barista",
+      "star_rating": 3,
+      "default_target_shifts": 5,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-10",
+      "display_name": "سام ثابت",
+      "role": "barista",
+      "star_rating": 2,
+      "default_target_shifts": 4,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-11",
+      "display_name": "کیان سیادتی",
+      "role": "barista",
+      "star_rating": 4,
+      "default_target_shifts": 4,
+      "can_baker_open": false,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "demo-staff-12",
+      "display_name": "علیرضا میرجمالی",
+      "role": "shift_supervisor",
+      "star_rating": 5,
+      "default_target_shifts": 5,
+      "can_baker_open": true,
+      "can_cashier": true,
+      "can_floor": true
+    },
+    {
+      "id": "review-barista-202612-1",
+      "display_name": "هیژا شریفی",
+      "role": "barista",
+      "star_rating": 1,
+      "default_target_shifts": 5,
+      "can_baker_open": false,
+      "can_cashier": false,
+      "can_floor": false
+    },
+    {
+      "id": "review-barista-202612-2",
+      "display_name": "دیبا قاسم‌زاده",
+      "role": "barista",
+      "star_rating": 1,
+      "default_target_shifts": 5,
+      "can_baker_open": false,
+      "can_cashier": false,
+      "can_floor": false
+    }
+  ]
+}
